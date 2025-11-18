@@ -1,0 +1,46 @@
+Question 2 : Essay :
+------------------------------
+---------------------
+What is the difference between forEach and for...of? When would you use each?
+you can't use break, continue or return with foreach but you can use it with for of ,
+we use foreach if we don't need to break, continue or return because it wont 
+and for of we use it if we want use async await method.
+                       -----------------------------------------
+What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples.
+hoisting means that JavaScript moves every declaration (variables or functions) to the top of the scope.
+// hoisting example                        
+console.log(x);
+var x=5;
+console.log(x);
+//the result is : 
+undefined
+5
+//TDZ example
+console.log(x);
+let x=5;
+console.log(x);
+// it will return error because we can't call x before initialization.
+                       -----------------------------------------
+What are the main differences between == and ===?
+== : when we compare values only.
+=== : when we compare values and data types.
+                       -----------------------------------------
+Explain how try-catch works and why it is important in async operations.
+try-catch method is a way to handle errors without crashing the whole application 
+if there is an error the catch scope will work else the catch block is skipped and the try scope will work.
+and its important in async operations because errors can crash the whole application.
+                       -----------------------------------------
+What’s the difference between type conversion and coercion? Provide examples of each.
+type conversion : when you manually convert the type of the variable.
+type coercion : when JavaScript automatically change the type of the variable.
+//type conversion example :
+var x=5;
+var y=Boolean(x);
+console.log(x); // 5
+console.log(y); // true
+//type coercion example :
+var x="5";
+var y=5;
+console.log(x+y); // 55
+console.log(x-y); // 0
+                       -----------------------------------------
